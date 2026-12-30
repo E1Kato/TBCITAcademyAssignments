@@ -10,7 +10,7 @@ import Playgrounds
         sum += i
         count += 1
     }
-    y = sum/count
+    average = sum/count
     print("საშოალო არითმეტიკული არის: \(average)")
     
         
