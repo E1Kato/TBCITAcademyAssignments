@@ -6,11 +6,11 @@ import Playgrounds
 #Playground {
     let nextYear: Int = 2027
     let celebrationScore: Double = 999.9999999
-    var ფული: Bool = false
+    var სამსახური: Bool = false
     var 🥳: String = "Happy New Year!"
-    print(nextYear)
-    print(celebrationScore)
-    print(ფული)
+    print("Next yaear is \(nextYear)")
+    print("Celebration score", celebrationScore)
+    print("Job stastus is:", სამსახური)
     print(🥳)
     
 }
